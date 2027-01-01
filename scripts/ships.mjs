@@ -4,7 +4,7 @@ const USER = process.env.SHIPS_USER || 'kerimembel';
 const OWNERS = (process.env.SHIPS_OWNERS || USER).split(',').map((s) => s.trim().toLowerCase());
 const TOKEN = process.env.GH_TOKEN || process.env.GITHUB_TOKEN || '';
 const ZONE = 'Europe/Istanbul';
-const SHIPS = 6;
+const SHIPS = 16;
 const DATA = new URL('../data/ships.json', import.meta.url);
 const SVG = new URL('../assets/kerim.svg', import.meta.url);
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -106,7 +106,8 @@ export function fileLines({total, busiest}) {
     "  email: 'kerim@rimabel.com',",
     '  ships: [',
     "    'CutieCure', 'CheffEye', 'Pawnce',",
-    "    'Pocketframe', 'Salon', 'ViralSlides',",
+    "    'ViralSlides', 'Dampi', 'Broadside',",
+    '    // and 10 more, down the page',
     '  ],',
     '  rules: [',
     "    'Ship it, then make it pretty.',",
